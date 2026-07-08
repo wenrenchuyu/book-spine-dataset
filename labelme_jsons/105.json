@@ -1,0 +1,348 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "book",
+      "points": [
+        [
+          38.90909090909092,
+          163.36363636363637
+        ],
+        [
+          2.5454545454545467,
+          2040.6363636363637
+        ],
+        [
+          184.36363636363635,
+          2022.4545454545453
+        ],
+        [
+          248.00000000000003,
+          163.36363636363637
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          243.45454545454547,
+          336.0909090909091
+        ],
+        [
+          193.45454545454547,
+          2017.9090909090908
+        ],
+        [
+          488.9090909090909,
+          2013.3636363636363
+        ],
+        [
+          511.6363636363636,
+          327.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          548.0,
+          340.6363636363636
+        ],
+        [
+          525.2727272727273,
+          2022.4545454545453
+        ],
+        [
+          811.6363636363636,
+          2013.3636363636363
+        ],
+        [
+          870.7272727272727,
+          345.1818181818182
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          879.8181818181818,
+          363.3636363636364
+        ],
+        [
+          857.0909090909091,
+          2026.9999999999998
+        ],
+        [
+          1161.6363636363635,
+          2008.8181818181818
+        ],
+        [
+          1161.6363636363635,
+          317.90909090909093
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          1198.0,
+          364.5
+        ],
+        [
+          1183.0,
+          2009.5
+        ],
+        [
+          1458.0,
+          2009.5
+        ],
+        [
+          1473.0,
+          339.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          1488.0,
+          399.5
+        ],
+        [
+          1503.0,
+          2004.5
+        ],
+        [
+          1763.0,
+          2004.5
+        ],
+        [
+          1763.0,
+          374.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          1783.0,
+          384.5
+        ],
+        [
+          1793.0,
+          1984.5
+        ],
+        [
+          2073.0,
+          1984.5
+        ],
+        [
+          2063.0,
+          389.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          2093.0,
+          384.5
+        ],
+        [
+          2103.0,
+          1979.5
+        ],
+        [
+          2383.0,
+          1984.5
+        ],
+        [
+          2343.0,
+          374.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          2403.0,
+          399.5
+        ],
+        [
+          2418.0,
+          1979.5
+        ],
+        [
+          2668.0,
+          1974.5
+        ],
+        [
+          2623.0,
+          394.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          2648.0,
+          389.5
+        ],
+        [
+          2698.0,
+          1974.5
+        ],
+        [
+          2948.0,
+          1974.5
+        ],
+        [
+          2913.0,
+          404.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          2938.0,
+          409.5
+        ],
+        [
+          2978.0,
+          1959.5
+        ],
+        [
+          3258.0,
+          1969.5
+        ],
+        [
+          3193.0,
+          399.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          3218.0,
+          419.5
+        ],
+        [
+          3278.0,
+          1969.5
+        ],
+        [
+          3533.0,
+          1974.5
+        ],
+        [
+          3473.0,
+          409.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "book",
+      "points": [
+        [
+          3528.0,
+          434.5
+        ],
+        [
+          3553.0,
+          1969.5
+        ],
+        [
+          3795.5,
+          1969.5
+        ],
+        [
+          3765.5,
+          424.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\origin_images\\105.jpg",
+  "imageData": null,
+  "imageHeight": 2304,
+  "imageWidth": 4096
+}
