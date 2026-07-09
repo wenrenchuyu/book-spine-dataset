@@ -64,4 +64,4 @@ labelme2yolo labelme_jsons/ yolo_dataset/
 
 ---
 
-*标注日期：2026年6月*
+*标注日期：2026年6月   如不符合训练需求标准，请自行调整编辑*
